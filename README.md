@@ -479,6 +479,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [SecurityTrails](https://securitytrails.com) | DNS and domain intelligence | `apiKey` | Yes | Freemium | [Docs](https://docs.securitytrails.com/) |
 | [Shodan](https://www.shodan.io) | Search engine for internet-connected devices | `apiKey` | Yes | Freemium | [Docs](https://developer.shodan.io/api) |
 | [VirusTotal](https://www.virustotal.com) | File and URL malware analysis | `apiKey` | Yes | Freemium | [Docs](https://developers.virustotal.com/) |
+| [VPNDetection](https://vpndetection.io/?utm_source=apifinder&utm_medium=referral&utm_campaign=listing) | Detects VPNs, proxies, Tor and hosting servers on any IP address | `apiKey` | Yes | Freemium | [Docs](https://docs.vpndetection.io/api?utm_source=apifinder&utm_medium=referral&utm_campaign=listing) |
 
 ### Shopping
 
